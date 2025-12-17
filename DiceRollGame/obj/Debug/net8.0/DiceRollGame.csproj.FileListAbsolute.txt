@@ -1,0 +1,14 @@
+Z:\C#\project\002_todo\DiceRollGame\obj\Debug\net8.0\DiceRollGame.GeneratedMSBuildEditorConfig.editorconfig
+Z:\C#\project\002_todo\DiceRollGame\obj\Debug\net8.0\DiceRollGame.AssemblyInfoInputs.cache
+Z:\C#\project\002_todo\DiceRollGame\obj\Debug\net8.0\DiceRollGame.AssemblyInfo.cs
+Z:\C#\project\002_todo\DiceRollGame\obj\Debug\net8.0\DiceRollGame.csproj.CoreCompileInputs.cache
+Z:\C#\project\002_todo\DiceRollGame\bin\Debug\net8.0\DiceRollGame.exe
+Z:\C#\project\002_todo\DiceRollGame\bin\Debug\net8.0\DiceRollGame.deps.json
+Z:\C#\project\002_todo\DiceRollGame\bin\Debug\net8.0\DiceRollGame.runtimeconfig.json
+Z:\C#\project\002_todo\DiceRollGame\bin\Debug\net8.0\DiceRollGame.dll
+Z:\C#\project\002_todo\DiceRollGame\bin\Debug\net8.0\DiceRollGame.pdb
+Z:\C#\project\002_todo\DiceRollGame\obj\Debug\net8.0\DiceRollGame.dll
+Z:\C#\project\002_todo\DiceRollGame\obj\Debug\net8.0\refint\DiceRollGame.dll
+Z:\C#\project\002_todo\DiceRollGame\obj\Debug\net8.0\DiceRollGame.pdb
+Z:\C#\project\002_todo\DiceRollGame\obj\Debug\net8.0\DiceRollGame.genruntimeconfig.cache
+Z:\C#\project\002_todo\DiceRollGame\obj\Debug\net8.0\ref\DiceRollGame.dll

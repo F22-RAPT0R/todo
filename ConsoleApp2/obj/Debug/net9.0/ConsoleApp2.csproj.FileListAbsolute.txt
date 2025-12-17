@@ -1,0 +1,14 @@
+Z:\C#\project\002_todo\ConsoleApp2\bin\Debug\net9.0\ConsoleApp2.exe
+Z:\C#\project\002_todo\ConsoleApp2\bin\Debug\net9.0\ConsoleApp2.deps.json
+Z:\C#\project\002_todo\ConsoleApp2\bin\Debug\net9.0\ConsoleApp2.runtimeconfig.json
+Z:\C#\project\002_todo\ConsoleApp2\bin\Debug\net9.0\ConsoleApp2.dll
+Z:\C#\project\002_todo\ConsoleApp2\bin\Debug\net9.0\ConsoleApp2.pdb
+Z:\C#\project\002_todo\ConsoleApp2\obj\Debug\net9.0\ConsoleApp2.GeneratedMSBuildEditorConfig.editorconfig
+Z:\C#\project\002_todo\ConsoleApp2\obj\Debug\net9.0\ConsoleApp2.AssemblyInfoInputs.cache
+Z:\C#\project\002_todo\ConsoleApp2\obj\Debug\net9.0\ConsoleApp2.AssemblyInfo.cs
+Z:\C#\project\002_todo\ConsoleApp2\obj\Debug\net9.0\ConsoleApp2.csproj.CoreCompileInputs.cache
+Z:\C#\project\002_todo\ConsoleApp2\obj\Debug\net9.0\ConsoleApp2.dll
+Z:\C#\project\002_todo\ConsoleApp2\obj\Debug\net9.0\refint\ConsoleApp2.dll
+Z:\C#\project\002_todo\ConsoleApp2\obj\Debug\net9.0\ConsoleApp2.pdb
+Z:\C#\project\002_todo\ConsoleApp2\obj\Debug\net9.0\ConsoleApp2.genruntimeconfig.cache
+Z:\C#\project\002_todo\ConsoleApp2\obj\Debug\net9.0\ref\ConsoleApp2.dll
